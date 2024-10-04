@@ -1,6 +1,6 @@
 (executables
  (names hello_world receive_post s3_cp)
- (libraries digestif.c cohttp-async base async_kernel core_unix.command_unix))
+ (libraries digestif.c cohttp-async base async_kernel core_unix.command_unix cst cstruct))
 
 (alias
  (name runtest)
